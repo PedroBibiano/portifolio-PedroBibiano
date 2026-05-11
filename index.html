@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Bibiano | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-theme"> <header id="navbar">
+    <nav class="container">
+        <div class="logo">Pedro<span>Bibiano</span></div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <div class="header-actions">
+            <button id="theme-btn" title="Alternar Tema">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section id="sobre" class="hero section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Olá, eu sou <span>Pedro Bibiano</span></h1>
+                <h2>Desenvolvedor & Acadêmico</h2>
+                <p>
+                    Sou estudante de <strong>Ciência da Computação</strong> e <strong>Matemática</strong> na UESC.
+                    Sou apaixonado por tecnologia e desenvolvimento de software, buscando constantemente
+                    construir soluções eficientes. Tenho foco em adquirir experiência prática e colaborar
+                    em projetos que utilizem arquiteturas robustas.
+                </p>
+                <div class="hobbies">
+                    <span>#Java</span> <span>#Python</span> <span>#Cálculo</span> <span>#DevOps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="formacao" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Minha Jornada Acadêmica</h2>
+            <div class="grid-formacao">
+                <div class="card">
+                    <i class="fas fa-university"></i>
+                    <h3>Ciência da Computação</h3>
+                    <p>3º Semestre em andamento.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-square-root-alt"></i>
+                    <h3>Bacharelado em Matemática</h3>
+                    <p>1º Semestre (UESC).</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-code-branch"></i>
+                    <h3>Conhecimentos</h3>
+                    <p>Java (Spring), Python, Docker, Git, SQL e Arquitetura Limpa.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-globe-americas"></i>
+                    <h3>Idiomas</h3>
+                    <p>Português (Nativo) e Inglês (Básico).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>EventClean</h3>
+                        <p>API de cadastro de eventos utilizando os princípios da <strong>Arquitetura Limpa</strong> para máxima manutenibilidade.</p>
+                        <a href="https://github.com/PedroBibiano/EventClean" target="_blank" class="btn-project">GitHub <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>MovieFlix</h3>
+                        <p>API de catálogo de filmes desenvolvida com <strong>Arquitetura por Camadas</strong>, focando em organização e escalabilidade.</p>
+                        <a href="https://github.com/PedroBibiano/MovieFlix-PedroBibiano" target="_blank" class="btn-project">GitHub <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Sistema Bancário Java</h3>
+                        <p>Simulador de operações bancárias focado em Lógica de Programação e POO (Programação Orientada a Objetos).</p>
+                        <a href="#" class="btn-project">Em breve</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> pedroabibiano@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +55 73 99143-9714</p>
+                </div>
+                <form id="form-contato" class="contact-form">
+                    <input type="text" id="nome" placeholder="Seu nome" required>
+                    <input type="email" id="email" placeholder="Seu e-mail" required>
+                    <textarea id="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+                    <button type="submit" class="btn-send">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2024 Pedro Bibiano. Criado para fins acadêmicos.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
